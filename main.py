@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Fortune in One Breath — make.fun entry (program/v1).
 
-Writes a single original fortune-cookie sentence for a person living
-in 2026 to /output/entry.txt. Deterministic: the same bytes every run.
+Writes one original fortune-cookie sentence for a person living in
+2026 to $OUTPUT_DIR/entry.txt (default /output). Deterministic: the
+same bytes on every run. The fortune is written fresh for this entry:
+a small, generous reminder to slow down in a year that never does.
 """
 
 import os
 
-FORTUNE = "When every screen shouts, the quietest voice is your own \u2014 listen to it first."
+FORTUNE = "In a year that never slows down, one unhurried breath is still yours to take."
 
 
 def main() -> None:
